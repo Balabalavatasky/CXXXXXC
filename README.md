@@ -1,0 +1,1 @@
+-NoProfile -NonInteractive -File "D:\PAM-dashboard\Invoke-PamFullRefresh.ps1" -Python "C:\Python314\python.exe" -Apply
